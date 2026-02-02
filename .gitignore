@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+.env.local
+
+# Results (keep structure, ignore outputs)
+results/*.json
+results/*.csv
+results/*.png
+!results/.gitkeep
+!results/README.md
+
+# Data (keep structure, ignore large files)
+data/*.parquet
+data/*.csv
+!data/sample_docs/
+!data/eval_queries.jsonl
+!data/ground_truth.jsonl
