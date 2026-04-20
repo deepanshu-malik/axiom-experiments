@@ -2,7 +2,7 @@
 
 Operational guide for each experiment notebook in `axiom-experiments/notebooks/`.
 
-For the philosophy behind experiments-first development, see [Experiments Overview](../../docs/experiments/overview.md).
+For the philosophy behind experiments-first development, see [Experiments Overview](../../axiom-core/docs/experiments/overview.md).
 
 ---
 
@@ -210,7 +210,7 @@ jupyter lab
 
 ## Related Docs
 
-- [Experiments Overview](../../docs/experiments/overview.md)
+- [Experiments Overview](../../axiom-core/docs/experiments/overview.md)
 - [axiom-experiments index](index.md)
-- [RAG Pipeline](../../docs/rag/pipeline.md)
+- [RAG Pipeline](../../axiom-core/docs/rag/pipeline.md)
 - [Models Reference](../../axiom-core/docs/models.md)

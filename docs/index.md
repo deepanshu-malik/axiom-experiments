@@ -91,7 +91,7 @@ python scripts/index_documents.py ~/axiom --clear
 
 ## Related Project Docs
 
-- [Experiments Overview](../../docs/experiments/overview.md)
-- [Notebook Guides](../../docs/experiments/notebooks.md)
-- [RAG Pipeline](../../docs/rag/pipeline.md)
+- [Experiments Overview](../../axiom-core/docs/experiments/overview.md)
+- [Notebook Guides](../../axiom-core/docs/experiments/notebooks.md)
+- [RAG Pipeline](../../axiom-core/docs/rag/pipeline.md)
 - [axiom-core](../../axiom-core/docs/index.md)
